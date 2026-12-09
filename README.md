@@ -148,6 +148,11 @@ Check our paper [here](https://proceedings.neurips.cc/paper_files/paper/2024/fil
 ```
 [![DOI](https://zenodo.org/badge/868888288.svg)](https://doi.org/10.5281/zenodo.14735580)
 
-The SCOREQ code is licensed under MIT license. Dependencies of the project are available under separate license terms.
+## License
 
-Copyright © 2024 Alessandro Ragano
+- **Code:** [MIT License](LICENSE).
+- **Pretrained weights** ([Zenodo](https://doi.org/10.5281/zenodo.13860325)): [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The synthetic-speech models were trained on VoiceMOS 2022 (BVCC) data, which includes Blizzard Challenge samples restricted to non-commercial use. Earlier releases of the weights were labelled CC BY 4.0; this was corrected in December 2026.
+- **Training data:** the models were trained on third-party datasets (NISQA Corpus, VoiceMOS 2022 / BVCC), which remain subject to their own license terms. Users considering commercial use should review those terms.
+- **Dependencies** are available under their own license terms.
+
+Copyright © 2024 Alessandro Ragano, University College Dublin
